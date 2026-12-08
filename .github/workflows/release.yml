@@ -13,7 +13,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Setup Developer Command Prompt
-        uses: ilammy/msvc-dev-cmd@release/v1
+        uses: dai29-natsusa/msvc-dev-cmd@release/v2
       - name: Check out source code
         uses: actions/checkout@v4
       - name: Compile and run some C code
