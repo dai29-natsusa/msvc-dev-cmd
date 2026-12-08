@@ -1,6 +1,6 @@
-<a href="https://github.com/ilammy/msvc-dev-cmd"><img alt="GitHub Actions status" src="https://github.com/ilammy/msvc-dev-cmd/workflows/msvc-dev-cmd/badge.svg"></a>
-
 # msvc-dev-cmd
+
+## Forked from `ilammy` repository, and do update Node version because the original repo seems become to non-maintain state
 
 [GitHub Action](https://github.com/features/actions) for configuring Developer Command Prompt for Microsoft Visual C++.
 
