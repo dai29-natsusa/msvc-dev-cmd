@@ -16,7 +16,7 @@ Basic usage for default compilation settings is like this:
 jobs:
   test:
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dai29-natsusa/msvc-dev-cmd@v2
       - name: Build something requiring CL.EXE
         run: |
@@ -41,7 +41,7 @@ jobs:
           - amd64_x86
           - amd64_arm64
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dai29-natsusa/msvc-dev-cmd@v2
         with:
           arch: ${{ matrix.arch }}
